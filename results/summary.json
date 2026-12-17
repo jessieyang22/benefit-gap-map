@@ -1,0 +1,36 @@
+{
+  "eitc_gap_usd_bn": 13.8,
+  "eitc_nonclaimers_m": 5.04,
+  "snap_gap_usd_bn": 10.7,
+  "snap_nonparticipants_m": 4.7,
+  "total_gap_usd_bn": 24.5,
+  "top_n": 10,
+  "top_states": [
+    "TX",
+    "CA",
+    "FL",
+    "NY",
+    "GA",
+    "AZ",
+    "NC",
+    "TN",
+    "SC",
+    "VA"
+  ],
+  "top_n_share_pct": 63.9,
+  "top3_states": [
+    "TX",
+    "CA",
+    "FL"
+  ],
+  "top3_share_pct": 41.5,
+  "states_snap_rate_100": 11,
+  "states_snap_majority_of_gap": 18,
+  "tx_snap_share_pct": 55.7,
+  "ma_snap_share_pct": 0.0,
+  "licu_in_top_states": 827,
+  "licu_members_top_states_m": 36.5,
+  "licu_needed_for_half_top_states": 46,
+  "licu_total_us": 2390,
+  "cu_total_us": 4271
+}
